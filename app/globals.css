@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+::selection {
+  background: #d98a24;
+  color: #0a2342;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.executive-frame {
+  position: relative;
+}
+
+.executive-frame::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(217, 138, 36, 0.5);
+  pointer-events: none;
+}
